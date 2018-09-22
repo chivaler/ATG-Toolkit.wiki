@@ -3,7 +3,7 @@ These files will be shown when resolving links.
 
 It's helpful when you, as example:
 * want to inject some OOTB components, like OrderManager, which is not defined in your module:
-[[images/suggestOrderManages.png|suggestOrderManager]]
+[[images/suggestOrderManager.png|suggestOrderManager]]
 * want to view original version of pipelinelink/component  etc which you extend/override:
 [[images/pipelineLinkOverride.png|pipelineLinkOverride]]
 * want to see all overrides of component or XML:
