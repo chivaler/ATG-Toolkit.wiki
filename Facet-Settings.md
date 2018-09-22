@@ -1,1 +1,10 @@
-text
+Facets in Jetbrains SDK are functionality, which allows to configure and store additional data for modules.
+ATG-Toolkit plugin provides ability to work with **ATG Facet**. It is used to hold ATG-related properties, namely:
+* Correspondence of project's module and ATG module. Property *Atg Module Name* is used for this purpose. If your resulting module is located in *$ATG_HOME/ParentModule/MyModule* you should use *ParentModule.MyModule* as its name
+* List of configuration roots inside module sources
+* List of configuration layer roots inside module sources and their layer names (Only basic functionality is provided now)
+* List of j2ee/web roots inside module sources
+
+*Be aware that modification of the root doesn't work from this page. You should use MarkAs actions for this purpose*
+
+[[images/facetSettings.png|suggestOrderManager]]
