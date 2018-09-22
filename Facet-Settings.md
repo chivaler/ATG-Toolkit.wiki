@@ -5,6 +5,6 @@ ATG-Toolkit plugin provides ability to work with **ATG Facet**. It is used to ho
 * List of configuration layer roots inside module sources and their layer names (Only basic functionality is provided now)
 * List of j2ee/web roots inside module sources
 
-*Be aware that modification of the root doesn't work from this page. You should use MarkAs actions for this purpose*
+*Be aware that modification of roots (addition or removal) doesn't work from the facet page. You should use MarkAs actions for this purpose*
 
 [[images/facetSettings.png|suggestOrderManager]]
