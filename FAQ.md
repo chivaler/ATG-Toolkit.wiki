@@ -1,8 +1,8 @@
 ### I found a bug/defect
 * Please raise an issue on [Issues Tracker](https://github.com/chivaler/ATG-Toolkit/issues) with detailed steps of reproduce. Priority will be chosen depending on its severity and estimated scope.
 
-### I found OOTB XMLs/DSP tags with bean name, which navigation wasn't implemented yet.
-* Please raise an issue on [Issues Tracker](https://github.com/chivaler/ATG-Toolkit/issues) with file example and list of tags which should be covered additionally. Suppose such extension could be delivered fast.
+### I found OOTB XMLs/DSP tags(with bean name), which navigation wasn't implemented yet.
+* Please raise an issue on [Issues Tracker](https://github.com/chivaler/ATG-Toolkit/issues) with list of tags and file example which should be covered additionally. Suppose such extension could be delivered fast.
 
 ### GoToComponent Action isn't available, or I don't see any activity when pressing Alt+P
 * Ensure that file is located under proper configuration root, or configuration layer root
