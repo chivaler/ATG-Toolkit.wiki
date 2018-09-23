@@ -38,8 +38,11 @@ This functionality could be switched on/off from the plugin settings page (*File
 
 **PS** When resolving link for the component/element - search is performed in all configuration roots of project, namely all config.jar attached as libraries, and chosen configuration roots for all modules in disregard of either this file is in dependent module or not
 
-### Features to be done in future:
+### Features planned for later releases:
 1. Move to background and decrease time which is needed for update all project to attach jar files
-1. Add Configurations for choosing, which sequence of modules will be used for running certain application. So resolving of components, classes skips those modules, which aren't related to application you are working now with
-1. Consider sequence of modules to know which its final component scope/class
 1. Improve rendering of GoTo and reference resolving results to show in the table more valuable information, and remove useless one
+1. Possibility to use *MANIFEST.MF* file from sources instead of target module folder. 
+1. Listening to the changes of *MANIFEST.MF* files of all project modules, to update list of libraries, when list of required modules had been changed
+1. Add Configurations for choosing, which sequence of modules will be used for running certain application. So resolving of components, classes skips those modules, which aren't related to application you are working now with
+1. Listening to the changes of *MANIFEST.MF* files of all project modules, to update list of libraries, when list of required modules had been changed
+1. Consider sequence of modules to know which its final component scope/class
