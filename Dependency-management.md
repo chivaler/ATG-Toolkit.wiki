@@ -1,12 +1,12 @@
 Plugins gives capability to attach Out-Of-The-Box(OOTB) components' configurations and OOTB classes to your modules.
 These files will be shown when resolving links. 
 
-It's helpful when you, as example:
-* want to inject some OOTB components, like OrderManager, which is not defined in your module:
+It's helpful when you want, as example:
+* Inject some OOTB components, like OrderManager, which is not defined in your module:
 [[images/suggestOrderManager.png|suggestOrderManager]]
-* want to view original version of pipelinelink/component  etc which you extend/override:
+* View original version of pipelinelink/component  etc which you extend/override:
 [[images/pipelineLinkOverride.png|pipelineLinkOverride]]
-* want to see all overrides of component or XML:
+* See all overrides of component or XML:
 [[images/orderrepositoryOverrides.png|repositoryOverride]]
 
 ### Prerequisites:
