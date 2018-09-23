@@ -32,11 +32,11 @@ It's helpful when you, as example:
 1. Due to exist limitations of JetBrains SDK, update of large number of modules, and addition of OOTB's libraries takes long time for large projects and UI freezes. Workarounds seeking is in progress
 ### Switching on/off
 This functionality could be switched on/off from the plugin settings page (*File | Settings | Languages & Frameworks | ATG Toolkit*) by two checkboxes:
-* Attach Configuration roots of dependent ATG modules to the project - this enables attaching of **configuration roots** from OOTB
-* Attach ClassPaths roots of dependent ATG modules to the project - this enables attaching on **classes roots** from OOTB
+* *Attach Configuration roots of dependent ATG modules to the project* - this enables attaching of *configuration roots* from OOTB modules
+* *Attach ClassPaths roots of dependent ATG modules to the project* - this enables attaching of *classes roots* from OOTB 
 [[images/pluginSettings.png|pluginSettings]]
 
-**PS** When resolving link for the component/element - search is performed in all configuration roots of project, namely all config.jar attached as libraries, and chosen configuration roots for all modules in disregard of either this file is in dependent module or not
+**PS** When resolve link to the component/element - search is performed in all configuration roots of project, namely all config.jar attached as libraries, and chosen configuration roots for all modules in disregard of either this file located in dependent module or not
 
 ### Features planned for later releases:
 1. Move to background and decrease time which is needed for update all project to attach jar files
