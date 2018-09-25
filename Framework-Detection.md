@@ -8,7 +8,7 @@ patterns, configured in plugin settings page *File | Settings | Languages & Fram
 
 In case, if detector finds needed property files and succeeded to determine their roots, it asks for user confirmation of attaching these roots.
 [[images/frameworkDetected.png|frameworkDetected.png]]
-[[images/frameworkDetected.png|frameworkSetup.png]]
+[[images/frameworkSetup.png|frameworkSetup.png]]
 
 After user's confirmation *ATG Facet*s will be created with configured configRoots/configLayerRoots for all modules where detector found such roots
 Besides when the create facet, detector seeks for the J2EE/Web roots inside module root. 
