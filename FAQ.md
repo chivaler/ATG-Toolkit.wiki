@@ -10,6 +10,12 @@
 ### Classes/configs of project's modules appeared as libraries after attaching Atg Libraries
 * These modules have wrongly set or empty property "ATG Module Name". So parser wasn't able determine that this libraries aren't OOTB, and already present in the project as sources. See [[Dependency-management|Dependency-management]] for details
 
+### I want to remove everything related to Facet
+* Go to *File | Project Structure | Facets | ATG Facet* and select all and remove them. After this plugin could be removed/disabled with no effects. Otherwise if facets removal was skipped, IDEA will notify about not-supported facets and propose to remove them
+
+### I don't want to setup Facets. Is there a easier solution?
+* Version 0.5 doesn't use Facet functionality, but has less functionality. It could be used with disabled plugin update.
+
 ### I have small ATG pet/mentoring project. How to try functionality, provided by plugin?
 * Install plugin named *ATG Toolkit* from plugin install page *File | Settings | Plugins | Browse Repositories*
 * In case if Framework Detector find folder with your configuration files you'll be asked to accept creation of facet configuration with configuration root set
