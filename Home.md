@@ -3,8 +3,8 @@ Main part of its functionality relates to simplifying of navigation between comp
 
 * [[Properties Files Capabilities|Properties-Files-Capabilities]] 
 * [[Java Classes Capabilities|Java-Classes-Capabilities]] 
-* [[JSP File Capabilities.md|JSP-File-Capabilities]] 
-* [[JSP File Capabilities.md|XML-Files-Capabilities]] 
+* [[JSP File Capabilities|JSP-File-Capabilities]] 
+* [[XML File Capabilities|XML-Files-Capabilities]] 
 
 Additional information
 * [[Framework-Detection|Framework-Detection]] 
