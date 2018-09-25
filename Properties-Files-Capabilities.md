@@ -6,6 +6,11 @@
 * Value of "$class=" property link to the java class
 * Keys link to fields of the class (or its parent)
 
+## AutoComplete capabilities (Ctrl+Space)
+* Proposes to set *$class* property, if it's not set yet
+* Proposes to set all fields which class have, which java class or its parents contain, excluding those parents which is set in property *Classes patterns which should be ignored when obtaining setters* of *File | Settings | Languages & Frameworks | ATG Toolkit*
+* Proposes all components instantiated with given property class
+
 ## GoTo overrides/references of this component(Alt+P)
 * Feature works, if files in located under configuration root, configuration layer root, or jar file to be able to determine component name
 * In case in there is only one file in search result - IDEA will navigate to it without showing GoTo window
