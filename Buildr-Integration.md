@@ -5,7 +5,8 @@ In such case developers could not spend time for manual choosing of the ATG-rela
 Please consider the template below to create suitable script for the project with proper relative paths and variables. 
 Such script should be included before evaluation of project's buildfile
 
-`after_define do |project|
+```ruby
+after_define do |project|
   ...
   project.iml.add_component("FacetManager") do |component|
     component.facet :type => 'AtgModuleConfiguration', :name => 'ATG Facet' do |facet|
@@ -42,6 +43,7 @@ Such script should be included before evaluation of project's buildfile
     end
   end
   ...
-end`
+end
+```
 
 
