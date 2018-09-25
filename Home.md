@@ -1,5 +1,5 @@
 This WIKI contains information about capabilities provided by ATG Toolkit plugin.
-Main part of its functionality relates to simplifying of navigation between components, and suggestions for easier editing
+Main part of its functionality relates to simplifying of navigation between components, and autocomplete suggestions for easier editing
 
 * [[Properties Files Capabilities|Properties-Files-Capabilities]] 
 * [[Java Classes Capabilities|Java-Classes-Capabilities]] 
